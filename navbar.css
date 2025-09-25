@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1d1c1d;
+  }
+.Top_navbar{
+    display: flex;            /* Enable flexbox */
+    flex-direction: row; 
+    justify-content: space-around;
+    height: 50px;     /* Align items in a row */ /* Space between items */
+    align-items: center;   
+    margin-bottom: 20px;
+
+}
+.Slack_img{
+    width:100px;
+}
+.navbar_button{
+        background-color:#611f69;  /* Green background */
+        color: white;               /* White text */
+        padding: 10px 20px;         /* Top-bottom and left-right padding */
+        border: none;               /* Remove default border */
+        border-radius: 5px;         /* Rounded corners */
+        cursor: pointer;            /* Pointer on hover */
+        font-size: 16px;            /* Text size */
+        transition: background-color 0.3s ease;
+}
+
+.search_bar{
+    width:30px;
+}
+.menu_bar{
+    width: 30px;
+}
+.left_side{
+    display: flex;            /* Enable flexbox */
+    flex-direction: row; 
+    justify-content: space-around;
+    height: 50px;     /* Align items in a row */ /* Space between items */
+    align-items: center;
+}
+.middle_side{
+    display: flex;            /* Enable flexbox */
+    flex:2; 
+    justify-content: space-around;    /* Align items in a row */ /* Space between items */
+    align-items: center;
+}
+.right_side{
+    display: flex;  
+    flex:1;          /* Enable flexbox */
+    flex-direction: row; 
+    justify-content: space-evenly;
+    height: 50px;     /* Align items in a row */ /* Space between items */
+    align-items: center;
+}
+.first_font{
+    font-size: 50px;
+    color:black;
+    text-align: center;
+    font-weight:bold;
+    margin:0px;
+
+}
+.second_font{
+    font-size: 20px;
+    color:black;
+    text-align: center;
+}
+.second_button{
+    background-color:#611f69;  /* Green background */
+    color: white;               /* White text */
+    padding: 20px 30px;         /* Top-bottom and left-right padding */
+    border: none;               /* Remove default border */
+    border-radius: 5px;         /* Rounded corners */
+    cursor: pointer;            /* Pointer on hover */
+    font-size: 20px;            /* Text size */
+    transition: background-color 0.3s ease;
+}
+.third_button{
+    background-color:white;  /* Green background */
+    color: #611f69;               /* White text */
+    padding: 20px 30px;         /* Top-bottom and left-right padding */
+    border: sloid;
+    border-color: #611f69;               /* Remove default border */
+    border-radius: 5px;         /* Rounded corners */
+    cursor: pointer;            /* Pointer on hover */
+    font-size: 20px; 
+    font-weight: bold;           /* Text size */
+    transition: background-color 0.3s ease;
+}
+.buttons{
+    diplay:flex;
+    align-items: center;
+}
